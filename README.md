@@ -1,0 +1,2 @@
+# SegundoParcial_Programacion_Python_version1_Agosto2026
+aplicacion basica para medir
